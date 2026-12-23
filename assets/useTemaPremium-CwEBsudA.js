@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/torre-D8I262zo.js","assets/rolldown-runtime-XKyaHtl9.js","assets/torre-8Mz0q9Jz.css"])))=>i.map(i=>d[i]);
+import{t as e}from"./react-DlmbjZJV.js";import{ht as t,mt as n,pt as r}from"./index-CJg-ijhP.js";import{t as i}from"./preload-helper-DDr0xbCm.js";var a=e();function o(e,o){let[s,c]=(0,a.useState)(()=>n(e));return t(o?s:null),(0,a.useEffect)(()=>{o&&i(()=>import(`./torre-D8I262zo.js`).then(e=>e.t),__vite__mapDeps([0,1,2]))},[o]),{tema:s,aoMudarTema:t=>{c(t),r(e,t)}}}export{o as t};
