@@ -1,0 +1,1 @@
+function e(e){return e.endsWith(`/`)?e:`${e}/`}function t(t,n){return`${e(t)}${n}/`}export{t as n,e as t};
